@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Training outputs, checkpoints, and datasets
+runs/
+work_dirs/
+weights/
+checkpoints/
+datasets/
+data/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

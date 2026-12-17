@@ -1,0 +1,14 @@
+# Core dependencies (YOLO11-OBB training & all evaluation suites)
+torch>=2.1.0
+ultralytics>=8.3.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+PyYAML>=6.0
+
+# Optional dependencies for cross-architecture MMRotate 1.x support (RTMDet-R):
+# Install via OpenMMLab's mim / wheel instructions matching your PyTorch & CUDA version:
+#   mmengine>=0.10.0
+#   mmcv>=2.0.0,<2.2.0
+#   mmdet>=3.1.0,<3.4.0
+#   mmrotate>=1.0.0rc1
